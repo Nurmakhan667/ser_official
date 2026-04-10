@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Каталог</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+
+<body>
+
+<h1>Каталог</h1>
+
+<input type="text" id="search" onkeyup="searchProducts()" placeholder="Поиск...">
+
+<div class="products">
+
+<div class="card fade-in">
+<img src="images/drill.jpg">
+<h3>Дрель</h3>
+<p>25000 ₸</p>
+
+<div class="stars">
+<span onclick="rate(this,1)">☆</span>
+<span onclick="rate(this,2)">☆</span>
+<span onclick="rate(this,3)">☆</span>
+<span onclick="rate(this,4)">☆</span>
+<span onclick="rate(this,5)">☆</span>
+</div>
+
+<button onclick="addToCart('Дрель',25000)">В корзину</button>
+</div>
+
+<div class="card fade-in">
+<img src="images/screwdriver.jpg">
+<h3>Шуруповерт</h3>
+<p>30000 ₸</p>
+
+<div class="stars">
+<span onclick="rate(this,1)">☆</span>
+<span onclick="rate(this,2)">☆</span>
+<span onclick="rate(this,3)">☆</span>
+<span onclick="rate(this,4)">☆</span>
+<span onclick="rate(this,5)">☆</span>
+</div>
+
+<button onclick="addToCart('Шуруповерт',30000)">В корзину</button>
+</div>
+
+<div class="card fade-in">
+<img src="images/grinder.jpg">
+<h3>Болгарка</h3>
+<p>20000 ₸</p>
+
+<div class="stars">
+<span onclick="rate(this,1)">☆</span>
+<span onclick="rate(this,2)">☆</span>
+<span onclick="rate(this,3)">☆</span>
+<span onclick="rate(this,4)">☆</span>
+<span onclick="rate(this,5)">☆</span>
+</div>
+
+<button onclick="addToCart('Болгарка',20000)">В корзину</button>
+</div>
+
+</div>
+
+<button onclick="toggleCart()">Корзина</button>
+
+<div id="cart">
+<h3>Корзина</h3>
+<ul id="cart-items"></ul>
+
+<button onclick="orderWhatsApp()">Заказать</button>
+</div>
+
+</body>
+</html>

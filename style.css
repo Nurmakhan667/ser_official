@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f8ff;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: #0d6efd;
+    color: white;
+}
+
+header a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 100px;
+}
+
+/* BUTTON */
+.btn {
+    background: #0d6efd;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+/* PRODUCTS */
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    width: 220px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* ANIMATION */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fade 1s forwards;
+}
+
+@keyframes fade {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* CART */
+#cart {
+    position: fixed;
+    right: -320px;
+    top: 0;
+    width: 320px;
+    height: 100%;
+    background: white;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+#cart.open {
+    right: 0;
+}
+
+/* SEARCH */
+#search {
+    padding: 10px;
+    width: 90%;
+    margin: 20px;
+}
+
+/* RATING */
+.stars span {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+/* SOCIAL */
+.socials {
+    text-align: center;
+    margin: 30px;
+}
